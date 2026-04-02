@@ -1,0 +1,695 @@
+2026-04-02 11:53:38 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Starting OrionpayMerchantReconciliationApplication using Java 21.0.2 with PID 35348 (C:\Users\chico\Github\projects\orionpay-merchant-reconciliation\target\classes started by chico in C:\Users\chico\Github\projects\orionpay-merchant-reconciliation)
+2026-04-02 11:53:38 [main] DEBUG c.o.m.r.OrionpayMerchantReconciliationApplication - Running with Spring Boot v3.5.11, Spring v6.2.16
+2026-04-02 11:53:38 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-02 11:53:38 [main] WARN  o.s.c.a.AnnotationConfigApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanDefinitionStoreException: Failed to process import candidates for configuration class [com.orionpay.merchant.reconciliation.OrionpayMerchantReconciliationApplication]: Error processing condition on org.springframework.boot.autoconfigure.batch.BatchAutoConfiguration$DataSourceInitializerConfiguration
+2026-04-02 11:53:38 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-02 11:53:38 [main] ERROR o.s.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanDefinitionStoreException: Failed to process import candidates for configuration class [com.orionpay.merchant.reconciliation.OrionpayMerchantReconciliationApplication]: Error processing condition on org.springframework.boot.autoconfigure.batch.BatchAutoConfiguration$DataSourceInitializerConfiguration
+	at org.springframework.context.annotation.ConfigurationClassParser.processImports(ConfigurationClassParser.java:627)
+	at org.springframework.context.annotation.ConfigurationClassParser$DeferredImportSelectorGroupingHandler.lambda$processGroupImports$1(ConfigurationClassParser.java:850)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.context.annotation.ConfigurationClassParser$DeferredImportSelectorGroupingHandler.processGroupImports(ConfigurationClassParser.java:847)
+	at org.springframework.context.annotation.ConfigurationClassParser$DeferredImportSelectorHandler.process(ConfigurationClassParser.java:817)
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:198)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:418)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:290)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:349)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:118)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:792)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:610)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
+	at com.orionpay.merchant.reconciliation.OrionpayMerchantReconciliationApplication.main(OrionpayMerchantReconciliationApplication.java:10)
+Caused by: java.lang.IllegalStateException: Error processing condition on org.springframework.boot.autoconfigure.batch.BatchAutoConfiguration$DataSourceInitializerConfiguration
+	at org.springframework.boot.autoconfigure.condition.SpringBootCondition.matches(SpringBootCondition.java:60)
+	at org.springframework.context.annotation.ConditionEvaluator.shouldSkip(ConditionEvaluator.java:99)
+	at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:247)
+	at org.springframework.context.annotation.ConfigurationClassParser.processMemberClasses(ConfigurationClassParser.java:427)
+	at org.springframework.context.annotation.ConfigurationClassParser.doProcessConfigurationClass(ConfigurationClassParser.java:308)
+	at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:281)
+	at org.springframework.context.annotation.ConfigurationClassParser.processImports(ConfigurationClassParser.java:617)
+	... 17 common frames omitted
+Caused by: java.lang.IllegalArgumentException: No enum constant org.springframework.boot.sql.init.DatabaseInitializationMode.FALSE
+	at java.base/java.lang.Enum.valueOf(Enum.java:293)
+	at org.springframework.boot.sql.init.DatabaseInitializationMode.valueOf(DatabaseInitializationMode.java:26)
+	at org.springframework.boot.autoconfigure.sql.init.OnDatabaseInitializationCondition.getDatabaseInitializationMode(OnDatabaseInitializationCondition.java:75)
+	at org.springframework.boot.autoconfigure.sql.init.OnDatabaseInitializationCondition.getMatchOutcome(OnDatabaseInitializationCondition.java:60)
+	at org.springframework.boot.autoconfigure.condition.SpringBootCondition.matches(SpringBootCondition.java:47)
+	... 23 common frames omitted
+2026-04-02 11:55:39 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Starting OrionpayMerchantReconciliationApplication using Java 21.0.2 with PID 31828 (C:\Users\chico\Github\projects\orionpay-merchant-reconciliation\target\classes started by chico in C:\Users\chico\Github\projects\orionpay-merchant-reconciliation)
+2026-04-02 11:55:39 [main] DEBUG c.o.m.r.OrionpayMerchantReconciliationApplication - Running with Spring Boot v3.5.11, Spring v6.2.16
+2026-04-02 11:55:39 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-02 11:55:40 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-02 11:55:40 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 JPA repository interfaces.
+2026-04-02 11:55:40 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-02 11:55:40 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7b6c6e70
+2026-04-02 11:55:40 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-02 11:55:40 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-02 11:55:40 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-04-02 11:55:40 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-02 11:55:41 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-02 11:55:41 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-02 11:55:41 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-02 11:55:42 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-02 11:55:42 [main] ERROR o.s.o.j.LocalContainerEntityManagerFactoryBean - Failed to initialize JPA EntityManagerFactory: [PersistenceUnit: default] Unable to build Hibernate SessionFactory; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema-validation: missing column [retry_count] in table [ops.settlement_entry]
+2026-04-02 11:55:42 [main] WARN  o.s.c.a.AnnotationConfigApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: [PersistenceUnit: default] Unable to build Hibernate SessionFactory; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema-validation: missing column [retry_count] in table [ops.settlement_entry]
+2026-04-02 11:55:42 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-02 11:55:42 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-02 11:55:42 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-02 11:55:42 [main] ERROR o.s.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: [PersistenceUnit: default] Unable to build Hibernate SessionFactory; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema-validation: missing column [retry_count] in table [ops.settlement_entry]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1826)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:607)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:974)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:628)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
+	at com.orionpay.merchant.reconciliation.OrionpayMerchantReconciliationApplication.main(OrionpayMerchantReconciliationApplication.java:10)
+Caused by: jakarta.persistence.PersistenceException: [PersistenceUnit: default] Unable to build Hibernate SessionFactory; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema-validation: missing column [retry_count] in table [ops.settlement_entry]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:431)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:364)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1873)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1822)
+	... 14 common frames omitted
+Caused by: org.hibernate.tool.schema.spi.SchemaManagementException: Schema-validation: missing column [retry_count] in table [ops.settlement_entry]
+	at org.hibernate.tool.schema.internal.AbstractSchemaValidator.validateTable(AbstractSchemaValidator.java:149)
+	at org.hibernate.tool.schema.internal.GroupedSchemaValidatorImpl.validateTables(GroupedSchemaValidatorImpl.java:46)
+	at org.hibernate.tool.schema.internal.AbstractSchemaValidator.performValidation(AbstractSchemaValidator.java:99)
+	at org.hibernate.tool.schema.internal.AbstractSchemaValidator.doValidation(AbstractSchemaValidator.java:77)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:289)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:144)
+	at java.base/java.util.HashMap.forEach(HashMap.java:1429)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:141)
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37)
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35)
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:324)
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:463)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1517)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:388)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419)
+	... 18 common frames omitted
+2026-04-02 11:58:56 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Starting OrionpayMerchantReconciliationApplication using Java 21.0.2 with PID 31568 (C:\Users\chico\Github\projects\orionpay-merchant-reconciliation\target\classes started by chico in C:\Users\chico\Github\projects\orionpay-merchant-reconciliation)
+2026-04-02 11:58:56 [main] DEBUG c.o.m.r.OrionpayMerchantReconciliationApplication - Running with Spring Boot v3.5.11, Spring v6.2.16
+2026-04-02 11:58:56 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-02 11:58:57 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-02 11:58:57 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 15 ms. Found 0 JPA repository interfaces.
+2026-04-02 11:58:57 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-02 11:58:57 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@37b56ac7
+2026-04-02 11:58:57 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-02 11:58:57 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-02 11:58:57 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-04-02 11:58:57 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-02 11:58:58 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-02 11:58:58 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-02 11:58:58 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-02 11:58:59 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-02 11:58:59 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 11:58:59 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Started OrionpayMerchantReconciliationApplication in 3.421 seconds (process running for 3.83)
+2026-04-02 11:58:59 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 11:58:59 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-02 11:58:59 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-02 12:06:01 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Starting OrionpayMerchantReconciliationApplication using Java 21.0.2 with PID 22384 (C:\Users\chico\Github\projects\orionpay-merchant-reconciliation\target\classes started by chico in C:\Users\chico\Github\projects\orionpay-merchant-reconciliation)
+2026-04-02 12:06:01 [main] DEBUG c.o.m.r.OrionpayMerchantReconciliationApplication - Running with Spring Boot v3.5.11, Spring v6.2.16
+2026-04-02 12:06:01 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-02 12:06:02 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-02 12:06:02 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 16 ms. Found 0 JPA repository interfaces.
+2026-04-02 12:06:02 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-02 12:06:02 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4c447c09
+2026-04-02 12:06:02 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-02 12:06:02 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-02 12:06:02 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-04-02 12:06:02 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-02 12:06:03 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-02 12:06:03 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-02 12:06:03 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-02 12:06:04 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-02 12:06:04 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 12:06:04 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Started OrionpayMerchantReconciliationApplication in 3.734 seconds (process running for 4.14)
+2026-04-02 12:07:44 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 12:07:44 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-02 12:07:44 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-02 12:07:47 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Starting OrionpayMerchantReconciliationApplication using Java 21.0.2 with PID 4972 (C:\Users\chico\Github\projects\orionpay-merchant-reconciliation\target\classes started by chico in C:\Users\chico\Github\projects\orionpay-merchant-reconciliation)
+2026-04-02 12:07:47 [main] DEBUG c.o.m.r.OrionpayMerchantReconciliationApplication - Running with Spring Boot v3.5.11, Spring v6.2.16
+2026-04-02 12:07:47 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-02 12:07:47 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-02 12:07:47 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 JPA repository interfaces.
+2026-04-02 12:07:47 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-02 12:07:47 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@37637a24
+2026-04-02 12:07:47 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-02 12:07:48 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-02 12:07:48 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-04-02 12:07:48 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-02 12:07:48 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-02 12:07:48 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-02 12:07:48 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-02 12:07:49 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-02 12:07:49 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 12:07:49 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Started OrionpayMerchantReconciliationApplication in 3.237 seconds (process running for 3.687)
+2026-04-02 12:08:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Starting Settlement Reconciliation Job via Scheduler...
+2026-04-02 12:08:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'executionDate':'{value=Thu Apr 02 12:08:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 12:08:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 12:08:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 20ms
+2026-04-02 12:08:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'executionDate':'{value=Thu Apr 02 12:08:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 38ms
+2026-04-02 12:08:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Settlement Reconciliation Job finished successfully.
+2026-04-02 12:09:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Starting Settlement Reconciliation Job via Scheduler...
+2026-04-02 12:09:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'executionDate':'{value=Thu Apr 02 12:09:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 12:09:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 12:09:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 8ms
+2026-04-02 12:09:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'executionDate':'{value=Thu Apr 02 12:09:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 24ms
+2026-04-02 12:09:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Settlement Reconciliation Job finished successfully.
+2026-04-02 12:09:04 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 12:09:04 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-02 12:09:04 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-02 12:36:48 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Starting OrionpayMerchantReconciliationApplication using Java 21.0.2 with PID 33156 (C:\Users\chico\Github\projects\orionpay-merchant-reconciliation\target\classes started by chico in C:\Users\chico\Github\projects\orionpay-merchant-reconciliation)
+2026-04-02 12:36:48 [main] DEBUG c.o.m.r.OrionpayMerchantReconciliationApplication - Running with Spring Boot v3.5.11, Spring v6.2.16
+2026-04-02 12:36:48 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-02 12:36:49 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-02 12:36:49 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 14 ms. Found 0 JPA repository interfaces.
+2026-04-02 12:36:49 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-02 12:36:49 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@37637a24
+2026-04-02 12:36:49 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-02 12:36:49 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-02 12:36:49 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-04-02 12:36:49 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-02 12:36:50 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-02 12:36:50 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-02 12:36:50 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-02 12:36:51 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-02 12:36:51 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 12:36:51 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Started OrionpayMerchantReconciliationApplication in 3.581 seconds (process running for 4.021)
+2026-04-02 12:37:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 12:37:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:37:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 12:37:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 12:37:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 20ms
+2026-04-02 12:37:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:37:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 40ms
+2026-04-02 12:37:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 12:38:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 12:38:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:38:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 12:38:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 12:38:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 6ms
+2026-04-02 12:38:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:38:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 14ms
+2026-04-02 12:38:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 12:39:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 12:39:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:39:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 12:39:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 12:39:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Processando liquidação para a transação_id: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:39:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Processando liquidação para a transação_id: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:39:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Processando liquidação para a transação_id: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:39:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Entrada de liquidação com ID 45e66086-1f97-4166-8971-5ea2b7983314 processada e status atualizado para PENDING.
+2026-04-02 12:39:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Entrada de liquidação com ID b2b834a6-ea06-4e48-bc83-c30c8fa49d6b processada e status atualizado para PENDING.
+2026-04-02 12:39:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Entrada de liquidação com ID 41004c2e-d1a2-4f21-9baf-19126f4f3c73 processada e status atualizado para PENDING.
+2026-04-02 12:39:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 393ms
+2026-04-02 12:39:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:39:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 402ms
+2026-04-02 12:39:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 12:39:21 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 12:39:21 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-02 12:39:21 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-02 12:39:41 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Starting OrionpayMerchantReconciliationApplication using Java 21.0.2 with PID 15564 (C:\Users\chico\Github\projects\orionpay-merchant-reconciliation\target\classes started by chico in C:\Users\chico\Github\projects\orionpay-merchant-reconciliation)
+2026-04-02 12:39:41 [main] DEBUG c.o.m.r.OrionpayMerchantReconciliationApplication - Running with Spring Boot v3.5.11, Spring v6.2.16
+2026-04-02 12:39:41 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-02 12:39:41 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-02 12:39:41 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 14 ms. Found 0 JPA repository interfaces.
+2026-04-02 12:39:41 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-02 12:39:42 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4317850d
+2026-04-02 12:39:42 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-02 12:39:42 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-02 12:39:42 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-04-02 12:39:42 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-02 12:39:42 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-02 12:39:42 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-02 12:39:42 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-02 12:39:43 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-02 12:39:43 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 12:39:43 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Started OrionpayMerchantReconciliationApplication in 3.401 seconds (process running for 3.936)
+2026-04-02 12:40:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 12:40:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:40:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 12:40:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 12:40:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Processando liquidação para a transação_id: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:40:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Processando liquidação para a transação_id: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:40:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Processando liquidação para a transação_id: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:40:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Entrada de liquidação com ID 45e66086-1f97-4166-8971-5ea2b7983314 processada e status atualizado para PENDING.
+2026-04-02 12:40:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Entrada de liquidação com ID b2b834a6-ea06-4e48-bc83-c30c8fa49d6b processada e status atualizado para PENDING.
+2026-04-02 12:40:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Entrada de liquidação com ID 41004c2e-d1a2-4f21-9baf-19126f4f3c73 processada e status atualizado para PENDING.
+2026-04-02 12:40:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 420ms
+2026-04-02 12:40:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:40:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 440ms
+2026-04-02 12:40:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 12:41:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 12:41:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:41:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 12:41:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 12:41:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 6ms
+2026-04-02 12:41:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:41:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 14ms
+2026-04-02 12:41:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 12:41:29 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 12:41:29 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-02 12:41:29 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-02 12:50:53 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Starting OrionpayMerchantReconciliationApplication using Java 21.0.2 with PID 33556 (C:\Users\chico\Github\projects\orionpay-merchant-reconciliation\target\classes started by chico in C:\Users\chico\Github\projects\orionpay-merchant-reconciliation)
+2026-04-02 12:50:53 [main] DEBUG c.o.m.r.OrionpayMerchantReconciliationApplication - Running with Spring Boot v3.5.11, Spring v6.2.16
+2026-04-02 12:50:53 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-02 12:50:53 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-02 12:50:53 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 14 ms. Found 0 JPA repository interfaces.
+2026-04-02 12:50:53 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-02 12:50:54 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4779aae6
+2026-04-02 12:50:54 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-02 12:50:54 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-02 12:50:54 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-04-02 12:50:54 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-02 12:50:54 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-02 12:50:54 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-02 12:50:54 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-02 12:50:55 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-02 12:50:55 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 12:50:55 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Started OrionpayMerchantReconciliationApplication in 3.136 seconds (process running for 3.463)
+2026-04-02 12:51:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 12:51:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:51:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 12:51:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 12:51:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 45e66086-1f97-4166-8971-5ea2b7983314 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:51:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada b2b834a6-ea06-4e48-bc83-c30c8fa49d6b (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:51:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 41004c2e-d1a2-4f21-9baf-19126f4f3c73 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:51:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Reconciliação concluída com sucesso para ID 45e66086-1f97-4166-8971-5ea2b7983314. Status finalizado como: PENDING.
+2026-04-02 12:51:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Reconciliação concluída com sucesso para ID b2b834a6-ea06-4e48-bc83-c30c8fa49d6b. Status finalizado como: PENDING.
+2026-04-02 12:51:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Reconciliação concluída com sucesso para ID 41004c2e-d1a2-4f21-9baf-19126f4f3c73. Status finalizado como: PENDING.
+2026-04-02 12:51:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 326ms
+2026-04-02 12:51:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:51:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 346ms
+2026-04-02 12:51:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 12:52:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 12:52:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:52:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 12:52:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 12:52:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 5ms
+2026-04-02 12:52:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:52:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 11ms
+2026-04-02 12:52:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 12:53:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 12:53:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:53:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 12:53:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 12:53:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 8ms
+2026-04-02 12:53:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:53:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 22ms
+2026-04-02 12:53:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 12:54:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 12:54:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:54:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 12:54:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 12:54:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 9ms
+2026-04-02 12:54:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:54:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 20ms
+2026-04-02 12:54:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 12:55:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 12:55:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:55:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 12:55:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 12:55:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 8ms
+2026-04-02 12:55:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:55:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 19ms
+2026-04-02 12:55:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 12:55:27 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 12:55:27 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-02 12:55:27 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-02 12:55:33 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Starting OrionpayMerchantReconciliationApplication using Java 21.0.2 with PID 23524 (C:\Users\chico\Github\projects\orionpay-merchant-reconciliation\target\classes started by chico in C:\Users\chico\Github\projects\orionpay-merchant-reconciliation)
+2026-04-02 12:55:33 [main] DEBUG c.o.m.r.OrionpayMerchantReconciliationApplication - Running with Spring Boot v3.5.11, Spring v6.2.16
+2026-04-02 12:55:33 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-02 12:55:34 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-02 12:55:34 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 20 ms. Found 0 JPA repository interfaces.
+2026-04-02 12:55:34 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-02 12:55:34 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4317850d
+2026-04-02 12:55:34 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-02 12:55:34 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-02 12:55:34 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-04-02 12:55:34 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-02 12:55:35 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-02 12:55:35 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-02 12:55:35 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-02 12:55:36 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-02 12:55:36 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 12:55:36 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Started OrionpayMerchantReconciliationApplication in 4.208 seconds (process running for 4.69)
+2026-04-02 12:56:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 12:56:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:56:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 12:56:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 12:56:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 45e66086-1f97-4166-8971-5ea2b7983314 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:56:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada b2b834a6-ea06-4e48-bc83-c30c8fa49d6b (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:56:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 41004c2e-d1a2-4f21-9baf-19126f4f3c73 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:56:00 [scheduling-1] DEBUG c.o.m.r.i.batch.SettlementItemWriter - Iniciando escrita de um lote com 3 itens.
+2026-04-02 12:56:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação confirmada e persistida: ID 45e66086-1f97-4166-8971-5ea2b7983314 | Status Final: PENDING
+2026-04-02 12:56:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação confirmada e persistida: ID b2b834a6-ea06-4e48-bc83-c30c8fa49d6b | Status Final: PENDING
+2026-04-02 12:56:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação confirmada e persistida: ID 41004c2e-d1a2-4f21-9baf-19126f4f3c73 | Status Final: PENDING
+2026-04-02 12:56:00 [scheduling-1] DEBUG c.o.m.r.i.batch.SettlementItemWriter - Lote de 3 itens processado com sucesso.
+2026-04-02 12:56:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 570ms
+2026-04-02 12:56:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:56:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 620ms
+2026-04-02 12:56:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 12:57:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 12:57:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:57:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 12:57:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 12:57:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 45e66086-1f97-4166-8971-5ea2b7983314 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:57:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada b2b834a6-ea06-4e48-bc83-c30c8fa49d6b (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:57:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 41004c2e-d1a2-4f21-9baf-19126f4f3c73 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:57:00 [scheduling-1] DEBUG c.o.m.r.i.batch.SettlementItemWriter - Iniciando escrita de um lote com 3 itens.
+2026-04-02 12:57:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação confirmada e persistida: ID 45e66086-1f97-4166-8971-5ea2b7983314 | Status Final: PENDING
+2026-04-02 12:57:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação confirmada e persistida: ID b2b834a6-ea06-4e48-bc83-c30c8fa49d6b | Status Final: PENDING
+2026-04-02 12:57:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação confirmada e persistida: ID 41004c2e-d1a2-4f21-9baf-19126f4f3c73 | Status Final: PENDING
+2026-04-02 12:57:00 [scheduling-1] DEBUG c.o.m.r.i.batch.SettlementItemWriter - Lote de 3 itens processado com sucesso.
+2026-04-02 12:57:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 32ms
+2026-04-02 12:57:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:57:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 53ms
+2026-04-02 12:57:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 12:57:29 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 12:57:29 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-02 12:57:29 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-02 12:57:31 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Starting OrionpayMerchantReconciliationApplication using Java 21.0.2 with PID 22436 (C:\Users\chico\Github\projects\orionpay-merchant-reconciliation\target\classes started by chico in C:\Users\chico\Github\projects\orionpay-merchant-reconciliation)
+2026-04-02 12:57:31 [main] DEBUG c.o.m.r.OrionpayMerchantReconciliationApplication - Running with Spring Boot v3.5.11, Spring v6.2.16
+2026-04-02 12:57:31 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-02 12:57:31 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-02 12:57:31 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 16 ms. Found 0 JPA repository interfaces.
+2026-04-02 12:57:31 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-02 12:57:32 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@593a6726
+2026-04-02 12:57:32 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-02 12:57:32 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-02 12:57:32 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-04-02 12:57:32 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-02 12:57:32 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-02 12:57:32 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-02 12:57:32 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-02 12:57:33 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-02 12:57:33 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 12:57:34 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Started OrionpayMerchantReconciliationApplication in 3.489 seconds (process running for 3.88)
+2026-04-02 12:58:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 12:58:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:58:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 12:58:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 12:58:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 45e66086-1f97-4166-8971-5ea2b7983314 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:58:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada b2b834a6-ea06-4e48-bc83-c30c8fa49d6b (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:58:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 41004c2e-d1a2-4f21-9baf-19126f4f3c73 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:58:00 [scheduling-1] DEBUG c.o.m.r.i.batch.SettlementItemWriter - Iniciando escrita de um lote com 3 itens.
+2026-04-02 12:58:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação confirmada e persistida: ID 45e66086-1f97-4166-8971-5ea2b7983314 | Status Final: PENDING
+2026-04-02 12:58:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação confirmada e persistida: ID b2b834a6-ea06-4e48-bc83-c30c8fa49d6b | Status Final: PENDING
+2026-04-02 12:58:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação confirmada e persistida: ID 41004c2e-d1a2-4f21-9baf-19126f4f3c73 | Status Final: PENDING
+2026-04-02 12:58:00 [scheduling-1] DEBUG c.o.m.r.i.batch.SettlementItemWriter - Lote de 3 itens processado com sucesso.
+2026-04-02 12:58:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 340ms
+2026-04-02 12:58:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:58:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 356ms
+2026-04-02 12:58:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 12:59:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 12:59:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:59:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 12:59:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 12:59:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 45e66086-1f97-4166-8971-5ea2b7983314 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:59:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada b2b834a6-ea06-4e48-bc83-c30c8fa49d6b (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:59:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 41004c2e-d1a2-4f21-9baf-19126f4f3c73 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 12:59:00 [scheduling-1] DEBUG c.o.m.r.i.batch.SettlementItemWriter - Iniciando escrita de um lote com 3 itens.
+2026-04-02 12:59:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação confirmada e persistida: ID 45e66086-1f97-4166-8971-5ea2b7983314 | Status Final: PENDING
+2026-04-02 12:59:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação confirmada e persistida: ID b2b834a6-ea06-4e48-bc83-c30c8fa49d6b | Status Final: PENDING
+2026-04-02 12:59:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação confirmada e persistida: ID 41004c2e-d1a2-4f21-9baf-19126f4f3c73 | Status Final: PENDING
+2026-04-02 12:59:00 [scheduling-1] DEBUG c.o.m.r.i.batch.SettlementItemWriter - Lote de 3 itens processado com sucesso.
+2026-04-02 12:59:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 29ms
+2026-04-02 12:59:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 12:59:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 44ms
+2026-04-02 12:59:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 12:59:03 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 12:59:03 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-02 12:59:03 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-02 13:04:31 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Starting OrionpayMerchantReconciliationApplication using Java 21.0.2 with PID 28288 (C:\Users\chico\Github\projects\orionpay-merchant-reconciliation\target\classes started by chico in C:\Users\chico\Github\projects\orionpay-merchant-reconciliation)
+2026-04-02 13:04:31 [main] DEBUG c.o.m.r.OrionpayMerchantReconciliationApplication - Running with Spring Boot v3.5.11, Spring v6.2.16
+2026-04-02 13:04:31 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-02 13:04:31 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-02 13:04:31 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 15 ms. Found 0 JPA repository interfaces.
+2026-04-02 13:04:31 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-02 13:04:32 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6dd1f638
+2026-04-02 13:04:32 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-02 13:04:32 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-02 13:04:32 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-04-02 13:04:32 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-02 13:04:32 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-02 13:04:32 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-02 13:04:32 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-02 13:04:33 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-02 13:04:33 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 13:04:34 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Started OrionpayMerchantReconciliationApplication in 3.482 seconds (process running for 3.953)
+2026-04-02 13:05:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 13:05:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:05:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 13:05:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 13:05:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 45e66086-1f97-4166-8971-5ea2b7983314 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:05:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada b2b834a6-ea06-4e48-bc83-c30c8fa49d6b (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:05:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 41004c2e-d1a2-4f21-9baf-19126f4f3c73 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:05:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID 45e66086-1f97-4166-8971-5ea2b7983314 | Status: PENDING
+2026-04-02 13:05:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID b2b834a6-ea06-4e48-bc83-c30c8fa49d6b | Status: PENDING
+2026-04-02 13:05:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID 41004c2e-d1a2-4f21-9baf-19126f4f3c73 | Status: PENDING
+2026-04-02 13:05:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 367ms
+2026-04-02 13:05:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:05:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 385ms
+2026-04-02 13:05:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 13:06:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 13:06:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:06:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 13:06:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 13:06:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 45e66086-1f97-4166-8971-5ea2b7983314 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:06:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada b2b834a6-ea06-4e48-bc83-c30c8fa49d6b (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:06:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 41004c2e-d1a2-4f21-9baf-19126f4f3c73 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:06:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID 45e66086-1f97-4166-8971-5ea2b7983314 | Status: PENDING
+2026-04-02 13:06:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID b2b834a6-ea06-4e48-bc83-c30c8fa49d6b | Status: PENDING
+2026-04-02 13:06:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID 41004c2e-d1a2-4f21-9baf-19126f4f3c73 | Status: PENDING
+2026-04-02 13:06:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 28ms
+2026-04-02 13:06:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:06:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 42ms
+2026-04-02 13:06:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 13:07:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 13:07:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:07:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 13:07:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 13:07:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 45e66086-1f97-4166-8971-5ea2b7983314 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:07:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada b2b834a6-ea06-4e48-bc83-c30c8fa49d6b (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:07:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 41004c2e-d1a2-4f21-9baf-19126f4f3c73 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:07:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID 45e66086-1f97-4166-8971-5ea2b7983314 | Status: PENDING
+2026-04-02 13:07:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID b2b834a6-ea06-4e48-bc83-c30c8fa49d6b | Status: PENDING
+2026-04-02 13:07:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID 41004c2e-d1a2-4f21-9baf-19126f4f3c73 | Status: PENDING
+2026-04-02 13:07:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 19ms
+2026-04-02 13:07:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:07:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 29ms
+2026-04-02 13:07:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 13:07:10 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 13:07:10 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-02 13:07:10 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-02 13:07:15 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Starting OrionpayMerchantReconciliationApplication using Java 21.0.2 with PID 30304 (C:\Users\chico\Github\projects\orionpay-merchant-reconciliation\target\classes started by chico in C:\Users\chico\Github\projects\orionpay-merchant-reconciliation)
+2026-04-02 13:07:15 [main] DEBUG c.o.m.r.OrionpayMerchantReconciliationApplication - Running with Spring Boot v3.5.11, Spring v6.2.16
+2026-04-02 13:07:15 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-02 13:07:15 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-02 13:07:15 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 21 ms. Found 0 JPA repository interfaces.
+2026-04-02 13:07:16 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-02 13:07:16 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6cd64b3f
+2026-04-02 13:07:16 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-02 13:07:16 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-02 13:07:16 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-04-02 13:07:16 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-02 13:07:17 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-02 13:07:17 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-02 13:07:17 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-02 13:07:18 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-02 13:07:18 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 13:07:19 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Started OrionpayMerchantReconciliationApplication in 4.941 seconds (process running for 5.385)
+2026-04-02 13:08:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 13:08:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:08:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 13:08:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 13:08:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 45e66086-1f97-4166-8971-5ea2b7983314 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:08:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada b2b834a6-ea06-4e48-bc83-c30c8fa49d6b (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:08:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 41004c2e-d1a2-4f21-9baf-19126f4f3c73 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:08:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID 45e66086-1f97-4166-8971-5ea2b7983314 | Status: PENDING
+2026-04-02 13:08:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID b2b834a6-ea06-4e48-bc83-c30c8fa49d6b | Status: PENDING
+2026-04-02 13:08:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID 41004c2e-d1a2-4f21-9baf-19126f4f3c73 | Status: PENDING
+2026-04-02 13:08:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 599ms
+2026-04-02 13:08:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:08:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 630ms
+2026-04-02 13:08:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 13:09:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 13:09:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:09:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 13:09:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 13:09:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 45e66086-1f97-4166-8971-5ea2b7983314 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:09:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada b2b834a6-ea06-4e48-bc83-c30c8fa49d6b (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:09:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 41004c2e-d1a2-4f21-9baf-19126f4f3c73 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:09:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID 45e66086-1f97-4166-8971-5ea2b7983314 | Status: PENDING
+2026-04-02 13:09:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID b2b834a6-ea06-4e48-bc83-c30c8fa49d6b | Status: PENDING
+2026-04-02 13:09:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID 41004c2e-d1a2-4f21-9baf-19126f4f3c73 | Status: PENDING
+2026-04-02 13:09:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 42ms
+2026-04-02 13:09:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:09:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 65ms
+2026-04-02 13:09:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 13:10:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 13:10:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:10:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 13:10:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 13:10:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 45e66086-1f97-4166-8971-5ea2b7983314 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:10:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada b2b834a6-ea06-4e48-bc83-c30c8fa49d6b (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:10:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 41004c2e-d1a2-4f21-9baf-19126f4f3c73 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:10:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID 45e66086-1f97-4166-8971-5ea2b7983314 | Status: PENDING
+2026-04-02 13:10:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID b2b834a6-ea06-4e48-bc83-c30c8fa49d6b | Status: PENDING
+2026-04-02 13:10:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID 41004c2e-d1a2-4f21-9baf-19126f4f3c73 | Status: PENDING
+2026-04-02 13:10:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 37ms
+2026-04-02 13:10:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:10:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 52ms
+2026-04-02 13:10:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 13:10:33 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 13:10:33 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-02 13:10:33 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-02 13:10:36 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Starting OrionpayMerchantReconciliationApplication using Java 21.0.2 with PID 5668 (C:\Users\chico\Github\projects\orionpay-merchant-reconciliation\target\classes started by chico in C:\Users\chico\Github\projects\orionpay-merchant-reconciliation)
+2026-04-02 13:10:36 [main] DEBUG c.o.m.r.OrionpayMerchantReconciliationApplication - Running with Spring Boot v3.5.11, Spring v6.2.16
+2026-04-02 13:10:36 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-02 13:10:37 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-02 13:10:37 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 14 ms. Found 0 JPA repository interfaces.
+2026-04-02 13:10:37 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-02 13:10:37 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6dd1f638
+2026-04-02 13:10:37 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-02 13:10:37 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-02 13:10:37 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-04-02 13:10:37 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-02 13:10:38 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-02 13:10:38 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-02 13:10:38 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-02 13:10:39 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-02 13:10:39 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 13:10:39 [main] INFO  c.o.m.r.OrionpayMerchantReconciliationApplication - Started OrionpayMerchantReconciliationApplication in 3.435 seconds (process running for 3.865)
+2026-04-02 13:11:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 13:11:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:11:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 13:11:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 13:11:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 45e66086-1f97-4166-8971-5ea2b7983314 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:11:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada b2b834a6-ea06-4e48-bc83-c30c8fa49d6b (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:11:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementItemProcessor - Iniciando reconciliação da entrada 41004c2e-d1a2-4f21-9baf-19126f4f3c73 (Status atual: PENDING) para a transação: daa6a258-7701-443b-a422-fde16beb8442
+2026-04-02 13:11:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID 45e66086-1f97-4166-8971-5ea2b7983314 | Status: SCHEDULED
+2026-04-02 13:11:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID b2b834a6-ea06-4e48-bc83-c30c8fa49d6b | Status: SCHEDULED
+2026-04-02 13:11:00 [scheduling-1] INFO  c.o.m.r.i.batch.SettlementItemWriter - Liquidação reconciliada e gravada: ID 41004c2e-d1a2-4f21-9baf-19126f4f3c73 | Status: SCHEDULED
+2026-04-02 13:11:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 562ms
+2026-04-02 13:11:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:11:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 599ms
+2026-04-02 13:11:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 13:12:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 13:12:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:12:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 13:12:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 13:12:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 11ms
+2026-04-02 13:12:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:12:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 33ms
+2026-04-02 13:12:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 13:13:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 13:13:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:13:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 13:13:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 13:13:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 8ms
+2026-04-02 13:13:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:13:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 25ms
+2026-04-02 13:13:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 13:14:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 13:14:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:14:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 13:14:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 13:14:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 7ms
+2026-04-02 13:14:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:14:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 24ms
+2026-04-02 13:14:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 13:15:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 13:15:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:15:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 13:15:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 13:15:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 20ms
+2026-04-02 13:15:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:15:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 48ms
+2026-04-02 13:15:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 13:16:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 13:16:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:16:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 13:16:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 13:16:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 17ms
+2026-04-02 13:16:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:16:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 55ms
+2026-04-02 13:16:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 13:17:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 13:17:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:17:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 13:17:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 13:17:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 15ms
+2026-04-02 13:17:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:17:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 35ms
+2026-04-02 13:17:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 13:18:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 13:18:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:18:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 13:18:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 13:18:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 6ms
+2026-04-02 13:18:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:18:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 15ms
+2026-04-02 13:18:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 13:19:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 13:19:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:19:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 13:19:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 13:19:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 4ms
+2026-04-02 13:19:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:19:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 19ms
+2026-04-02 13:19:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 13:20:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Iniciando o Job de Reconciliação de Liquidação via Agendador...
+2026-04-02 13:20:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] launched with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:20:00 BRT 2026, type=class java.util.Date, identifying=true}'}]
+2026-04-02 13:20:00 [scheduling-1] INFO  o.s.batch.core.job.SimpleStepHandler - Executing step: [settlementReconcilerStep]
+2026-04-02 13:20:00 [scheduling-1] INFO  o.s.batch.core.step.AbstractStep - Step: [settlementReconcilerStep] executed in 10ms
+2026-04-02 13:20:00 [scheduling-1] INFO  o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=settlementReconcilerJob]] completed with the following parameters: [{'dataExecucao':'{value=Thu Apr 02 13:20:00 BRT 2026, type=class java.util.Date, identifying=true}'}] and the following status: [COMPLETED] in 29ms
+2026-04-02 13:20:00 [scheduling-1] INFO  c.o.m.r.i.b.SettlementReconciliationScheduler - Job de Reconciliação de Liquidação finalizado com sucesso.
+2026-04-02 13:20:33 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-02 13:20:33 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-02 13:20:33 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

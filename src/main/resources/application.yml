@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: orionpay-merchant-reconciliation
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/orion_payments?currentSchema=core,ops,sales,accounting,audit
+    username: postgres
+    password: admin
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: false
+        default_schema: ops
+
+  batch:
+    job:
+      enabled: false
+    jdbc:
+      initialize-schema: always
+
+# Configurações customizadas da aplicação
+app:
+  reconciliation:
+    #cron: "0 0/5 * * * ?" # Rodar a cada 5 minutos
+    cron: "0 * * * * ?" # Rodar a cada 5 minutos
+logging:
+  level:
+    root: INFO
+    com.orionpay.merchant.reconciliation: DEBUG
+    org.springframework.batch: INFO
