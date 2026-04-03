@@ -15,40 +15,29 @@ import java.net.ConnectException;
 public class SettlementSkipPolicy implements SkipPolicy {
 
     private static final Logger logger = LoggerFactory.getLogger(SettlementSkipPolicy.class);
-    private static final int MAX_SKIP_COUNT = 100; // Limite total de itens pulados por execução
+    private static final int MAX_SKIP_COUNT = 100;
 
     @Override
     public boolean shouldSkip(@NonNull Throwable t, long skipCount) throws SkipLimitExceededException {
-        // Regra 1: Limite total de itens pulados
         if (skipCount >= MAX_SKIP_COUNT) {
-            logger.error("Limite máximo de pulos atingido ({}). Abortando step.", MAX_SKIP_COUNT);
             return false;
         }
 
-        // Regra 2: Pular Exceções de Negócio (ex: dados inválidos na transação, conta não encontrada)
-        // Isso permite que o Job continue processando outros registros mesmo com erros de domínio.
+        // 1. Pular explicitamente erros de domínio
         if (t instanceof BusinessException) {
-            logger.warn("Pulo (Skip) por erro de negócio [Item: {}]: {}", skipCount, t.getMessage());
+            logger.warn("Pulo por erro de negócio: {}", t.getMessage());
             return true;
         }
 
-        // Regra 3: Pular Erros de Conexão Temporários
-        // Erros de rede/timeout podem ser ignorados para tentar processar outros registros que podem estar em outro shard/servidor.
+        // 2. Pular erros de rede temporários
         if (t instanceof ConnectException) {
-            logger.warn("Pulo (Skip) por erro de conexão temporário [Item: {}]: {}", skipCount, t.getMessage());
+            logger.warn("Pulo por erro de rede: {}", t.getMessage());
             return true;
         }
 
-        // Regra 4: Erros Críticos de Banco de Dados (DataAccessException)
-        // Se houver um erro de sintaxe SQL ou perda de conexão total com o banco, não pular.
-        // O Job deve parar para evitar um loop de erros em todos os registros.
-        if (t instanceof DataAccessException) {
-            logger.error("Erro crítico de banco de dados. Não será realizado o pulo. Abortando...");
-            return false;
-        }
-
-        // Regra Padrão: Para qualquer outro erro desconhecido, realizar o log e pular (modo seguro)
-        logger.error("Erro não esperado [Pulo: {}]. Causa: {}", skipCount, t.getClass().getSimpleName(), t);
-        return true;
+        // 3. NÃO pular erros de banco ou erros graves/desconhecidos (para permitir RESTART)
+        // Se retornar false, o Step falha e o Job para, permitindo ser reiniciado do ponto de falha.
+        logger.error("ERRO GRAVE DETECTADO. O Job será interrompido para permitir recuperação manual/restart. Causa: {}", t.getMessage());
+        return false;
     }
 }

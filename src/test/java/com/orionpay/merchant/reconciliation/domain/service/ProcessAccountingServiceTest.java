@@ -1,6 +1,7 @@
 package com.orionpay.merchant.reconciliation.domain.service;
 
 import com.orionpay.merchant.reconciliation.domain.entity.Journal;
+import com.orionpay.merchant.reconciliation.domain.entity.LedgerAccount;
 import com.orionpay.merchant.reconciliation.domain.entity.LedgerEntry;
 import com.orionpay.merchant.reconciliation.domain.entity.Transaction;
 import com.orionpay.merchant.reconciliation.domain.repository.AccountingRepository;
@@ -38,8 +39,10 @@ class ProcessAccountingServiceTest {
     void execute_WhenTransactionExists_ShouldCreateJournalAndLedgerEntries() {
         UUID transactionId = UUID.randomUUID();
         UUID merchantId = UUID.randomUUID();
-        UUID merchantAccountId = UUID.randomUUID();
-        UUID companyRevenueAccountId = UUID.randomUUID();
+        LedgerAccount merchantAccountId = new LedgerAccount();
+        merchantAccountId.setAccountId(UUID.randomUUID());
+        LedgerAccount companyRevenueAccountId = new LedgerAccount() ;
+        companyRevenueAccountId.setAccountId(UUID.randomUUID());
 
         Transaction transaction = new Transaction();
         transaction.setId(transactionId);

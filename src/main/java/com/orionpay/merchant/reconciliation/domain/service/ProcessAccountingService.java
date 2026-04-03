@@ -1,6 +1,7 @@
 package com.orionpay.merchant.reconciliation.domain.service;
 
 import com.orionpay.merchant.reconciliation.domain.entity.Journal;
+import com.orionpay.merchant.reconciliation.domain.entity.LedgerAccount;
 import com.orionpay.merchant.reconciliation.domain.entity.LedgerEntry;
 import com.orionpay.merchant.reconciliation.domain.entity.Transaction;
 import com.orionpay.merchant.reconciliation.domain.repository.AccountingRepository;
@@ -43,13 +44,13 @@ public class ProcessAccountingService implements ProcessAccountingUseCase {
         accountingRepository.saveJournal(journal);
 
         // 2. Lançamento de Crédito para o Lojista (Valor Líquido)
-        UUID merchantAccountId = accountingRepository.findMerchantAccountId(transaction.getMerchantId());
+        LedgerAccount merchantAccountId = accountingRepository.findMerchantAccountId(transaction.getMerchantId());
         if (merchantAccountId == null) {
             throw new IllegalStateException("Conta contábil do lojista não encontrada.");
         }
 
         createLedgerEntry(
-                journal.getId(),
+                journal,
                 merchantAccountId,
                 transaction.getNetAmount(),
                 "CREDIT",
@@ -60,9 +61,9 @@ public class ProcessAccountingService implements ProcessAccountingUseCase {
         // 3. Lançamento de Crédito para a OrionPay (Receita de MDR)
         BigDecimal mdrAmount = transaction.getAmount().subtract(transaction.getNetAmount());
         if (mdrAmount.compareTo(BigDecimal.ZERO) > 0) {
-            UUID companyRevenueAccountId = accountingRepository.findCompanyRevenueAccountId();
+            LedgerAccount companyRevenueAccountId = accountingRepository.findCompanyRevenueAccountId();
             createLedgerEntry(
-                    journal.getId(),
+                    journal,
                     companyRevenueAccountId,
                     mdrAmount,
                     "CREDIT",
@@ -75,8 +76,8 @@ public class ProcessAccountingService implements ProcessAccountingUseCase {
     }
 
     private void createLedgerEntry(
-            UUID journalId,
-            UUID accountId,
+            Journal journal,
+            LedgerAccount accountId,
             BigDecimal amount,
             String type,
             String description,
@@ -84,8 +85,8 @@ public class ProcessAccountingService implements ProcessAccountingUseCase {
     ) {
         LedgerEntry entry = new LedgerEntry();
         entry.setId(UUID.randomUUID());
-        entry.setJournalId(journalId);
-        entry.setAccountId(accountId);
+        entry.setJournal(journal);
+        entry.setAccount(accountId);
         entry.setAmount(amount);
         entry.setType(type);
         entry.setDescription(description);
