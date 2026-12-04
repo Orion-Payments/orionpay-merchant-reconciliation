@@ -1,25 +1,30 @@
 server:
-  port: 8085
+  port: 8086
 
 spring:
   application:
     name: orionpay-merchant-reconciliation
 
+  # --- BANCO DE DADOS ---
   datasource:
-    url: jdbc:postgresql://localhost:5432/orion_payments?currentSchema=core,ops,sales,accounting,audit
-    username: postgres
-    password: admin
-    driver-class-name: org.postgresql.Driver
-
+    url: jdbc:postgresql://${SPRING_DATASOURCE_HOST:localhost}:5432/orionpay_db
+    username: ${SPRING_DATASOURCE_USERNAME:orion_admin}
+    password: ${SPRING_DATASOURCE_PASSWORD:orion_password}
   jpa:
-    database-platform: org.hibernate.dialect.PostgreSQLDialect
     hibernate:
       ddl-auto: validate
     show-sql: false
     properties:
       hibernate:
-        format_sql: false
-        default_schema: ops
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+    # --- MENSAGERIA (Corrigido sem duplicatas) ---
+  rabbitmq:
+    host: ${SPRING_RABBITMQ_HOST:localhost}
+    port: 5672
+    username: ${SPRING_RABBITMQ_USER:orion_admin}
+    password: ${SPRING_RABBITMQ_PASS:orion_password}
 
   batch:
     job:
