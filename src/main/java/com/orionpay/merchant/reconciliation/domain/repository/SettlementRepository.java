@@ -6,6 +6,5 @@ import java.util.UUID;
 public interface SettlementRepository {
     SettlementEntry findById(UUID id);
     void save(SettlementEntry settlementEntry);
-    boolean existsLedgerEntryForTransaction(UUID transactionId);
 }
 
