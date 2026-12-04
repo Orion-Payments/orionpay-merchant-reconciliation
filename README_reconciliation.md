@@ -6,6 +6,22 @@ Este projeto implementa um serviço de reconciliação de liquidações para a p
 
 O objetivo principal deste serviço é processar entradas de liquidação (`SettlementEntry`) que estão no status `PENDING`, verificar sua situação contábil e atualizar seu status para `SCHEDULED` ou `FAILED`. Ele utiliza uma estratégia de resiliência baseada em retentativas via mensageria e uma rede de segurança via processamento em lote.
 
+## Regras de Negócio
+
+O propósito central do sistema de reconciliação é garantir a consistência e a integridade dos dados financeiros entre as operações da plataforma e os registros contábeis.
+
+1.  **Objetivo da Reconciliação**: Processar todas as liquidações (`SettlementEntry`) que se encontram no estado `PENDING`.
+
+2.  **Critério de Sucesso**: Uma liquidação é considerada reconciliada com sucesso quando o processo de escrituração contábil (lançamentos de partidas dobradas) é executado sem erros. Após a conclusão bem-sucedida, o status da liquidação é alterado para `SCHEDULED`.
+
+3.  **Critério de Falha**: Se ocorrer qualquer erro durante a escrituração contábil (ex: inconsistência de dados, falha na comunicação com o módulo de contabilidade), o processo é interrompido para aquela liquidação e seu status é alterado para `FAILED`. Isso permite uma análise manual posterior da causa da falha.
+
+4.  **Gatilhos para Processamento**: A reconciliação de uma liquidação pode ser iniciada por dois mecanismos distintos:
+    *   **Processamento em Tempo Real (via Mensageria)**: Uma mensagem contendo os dados da liquidação é enviada para a fila `liquidation.queue` no RabbitMQ, disparando o processo imediatamente.
+    *   **Processamento em Lote (Batch)**: Um job agendado (Scheduler) verifica periodicamente o banco de dados em busca de liquidações que permaneceram no estado `PENDING` por um tempo superior ao esperado (configurado para mais de 10 minutos), atuando como uma rede de segurança contra falhas no sistema de mensageria.
+
+5.  **Garantia de Idempotência**: O sistema é projetado para ser idempotente. Isso significa que, mesmo que uma liquidação seja processada múltiplas vezes (devido a retentativas de mensagens ou reexecuções do job), o resultado final será consistente e sem duplicidade de lançamentos contábeis. O controle é realizado através da verificação do status atual da `SettlementEntry` antes de iniciar o processamento.
+
 ## Estratégia de Resiliência e Fluxo de Mensageria
 
 O sistema utiliza o RabbitMQ para processamento assíncrono com uma estratégia de **Wait Queues** e **Dead Letter Queues (DLQ)** para garantir que nenhuma liquidação seja perdida.
