@@ -11,6 +11,7 @@ import org.springframework.batch.core.JobParametersBuilder;
 import org.springframework.batch.core.launch.JobLauncher;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.context.ApplicationContext;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.test.context.DynamicPropertyRegistry;
 import org.springframework.test.context.DynamicPropertySource;
@@ -50,6 +51,18 @@ class FinancialConsistencyIT {
 
     @Autowired
     private JdbcTemplate jdbcTemplate;
+
+    @Autowired
+    private ApplicationContext context;
+
+    @Test
+    void onlyJobIsSettlementReconciler_stuckWithdrawalsBelongToPayout() {
+        // Saques presos (WAITING_BANK_CONFIRMATION) são do orionpay-merchant-payout (ADR 0002 do merchant-service).
+        // O antigo payoutReconciliationJob ("Zelador") lançava WITHDRAWAL_COMPLETED (débito de novo) ao confirmar
+        // e marcava FAILED sem devolver o dinheiro.
+        org.assertj.core.api.Assertions.assertThat(context.getBeanNamesForType(Job.class))
+                .containsExactly("settlementReconcilerJob");
+    }
 
     @Autowired
     private SettlementService settlementService;
