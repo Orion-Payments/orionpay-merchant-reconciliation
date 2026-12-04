@@ -31,14 +31,4 @@ public class SettlementRepositoryImpl implements SettlementRepository {
             entityManager.merge(settlementEntry);
         }
     }
-
-    @Override
-    public boolean existsLedgerEntryForTransaction(UUID transactionId) {
-        // Verificamos na tabela de ledger se já existe uma entrada com este correlation_id (transaction_id)
-        String query = "SELECT COUNT(l) FROM LedgerEntry l WHERE l.correlationId = :transactionId";
-        Long count = entityManager.createQuery(query, Long.class)
-                .setParameter("transactionId", transactionId)
-                .getSingleResult();
-        return count > 0;
-    }
 }
